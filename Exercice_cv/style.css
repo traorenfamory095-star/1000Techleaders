@@ -1,0 +1,35 @@
+* {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    box-sizing: border-box;
+    margin: 0;
+    color: var(--ternary-color);
+}
+
+
+:root{
+    --primary-color: #142A44;
+    --secondary-color: hsl(213, 39%, 47%);
+    --ternary-color: #DCEAF7;
+}
+
+header, footer{
+    background: var(--secondary-color);
+    padding: 10px;
+}
+
+main {
+    background-color: var(--primary-color);
+    padding: 10px;
+}
+
+section {
+    margin-bottom: 20px;
+}
+
+footer a:hover{
+    color: var(--primary-color);
+}
+
+.image {
+    border-radius: 50%;
+}
